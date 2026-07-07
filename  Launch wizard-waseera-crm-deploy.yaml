@@ -1,0 +1,16 @@
+template-file-path: template.yaml
+parameters:
+  ExistingSubnetB: ''
+  SubnetACidrBlock: 192.168.0.0/20
+  ExistingSubnetA: ''
+  UseStableTagging: 'Yes'
+  VpcCidrBlock: 192.168.0.0/16
+  AdminName: waseera
+  ExistingVPCId: ''
+  EgressCidr: 0.0.0.0/0
+  SubnetBCidrBlock: 192.168.16.0/20
+  DeployMCPServer: 'Yes'
+  AdminEmail: A.Aloshayni@waseera.sa
+tags:
+  LaunchWizardApplicationType: SO0062
+  LaunchWizardResourceGroupID: 27fb0be8-c09c-4507-b879-2395c3f152eb
