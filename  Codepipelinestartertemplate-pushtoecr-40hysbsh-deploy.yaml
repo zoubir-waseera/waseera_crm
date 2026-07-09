@@ -1,0 +1,12 @@
+template-file-path: template.yaml Codepipelinestartertemplate-pushtoecr-40hysbsh-deploy.yaml
+parameters:
+  ImageTag: latest
+  DockerBuildContext: .
+  DockerFilePath: ./Dockerfile
+  CodePipelineName: SimpleDockerService-0
+  ConnectionArn: >-
+    arn:aws:codeconnections:us-east-1:664267706210:connection/2f5ba1e6-cb02-4470-9735-f635116d3346
+  BranchName: azure-crm
+  RetentionPolicy: Retain
+  FullRepositoryId: zoubir-waseera/crm-platform
+tags: {}
